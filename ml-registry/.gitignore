@@ -32,3 +32,4 @@ build/
 ### VS Code ###
 .vscode/
 lancer l'app.txt
+src/main/resources/data.sql
